@@ -9,3 +9,14 @@ build/
 
 # macOS files
 .DS_Store
+
+# IDE
+.idea/
+cpp/.idea/
+
+# Compiled binaries
+cpp/main
+
+# Build directories
+build/
+cmake-build-*/
